@@ -28,7 +28,7 @@ a{color:var(--hit);text-underline-offset:3px}
 h1{font-size:clamp(72px,11vw,128px);line-height:.85}
 .lead{font-size:clamp(19px,2.2vw,22px);line-height:1.45;color:#ddd5e1;margin-top:18px;max-width:30ch}
 .meta{margin-top:18px;font-size:15px;color:#9d95a3}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{font:700 17px/1 Figtree,system-ui,sans-serif;padding:15px 22px;border-radius:8px;background:#f0a04b;color:#1f1c24;text-decoration:none;box-shadow:0 4px 0 #a45805}.btn:hover{transform:translateY(-1px);box-shadow:0 5px 0 #a45805}.btn.ghost{background:none;color:#f4f0f6;box-shadow:inset 0 0 0 2px #5a5262}.btn.ghost:hover{box-shadow:inset 0 0 0 2px #f0a04b}.hero .say{padding-bottom:40px}
-.hero figure{margin-bottom:-2px}.hero img{width:100%;border-radius:10px 10px 0 0}
+#watch video{display:block;width:100%;height:auto;margin-top:20px;border-radius:10px;background:#17141b}.hero figure{margin-bottom:-2px}.hero img{width:100%;border-radius:10px 10px 0 0}
 main section{padding-top:clamp(56px,8vw,88px)}
 h2{font-size:clamp(40px,5vw,52px)}.sub{color:var(--mut);margin-top:6px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);padding-bottom:28px}
@@ -86,6 +86,12 @@ footer{margin-top:80px;padding:28px 0 40px;border-top:1px solid var(--line);colo
 <div><h3>Materials that matter</h3><p>Each metal has its own melting point, strength and acid resistance, and that decides what you can build with it.</p></div>
 <div><h3>Things move</h3><p>Water wheels turn and hammers strike, so you can see your workshop at work.</p></div>
 </div>
+</section>
+
+<section id="watch">
+<h2>Era 0 in 43 seconds</h2>
+<p class="sub">Every machine of the first era, in the order you build it, with what each one makes.</p>
+<video controls playsinline muted preload="none" poster="era0-poster.jpg" width="1920" height="1080"><source src="era0.mp4" type="video/mp4"></video>
 </section>
 
 <section id="road">
