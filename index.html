@@ -91,7 +91,11 @@ footer{margin-top:80px;padding:28px 0 40px;border-top:1px solid var(--line);colo
 <section id="watch">
 <h2>Era 0 in 43 seconds</h2>
 <p class="sub">Every machine of the first era, in the order you build it, with what each one makes.</p>
-<video controls playsinline muted preload="none" poster="era0-poster.jpg" width="1920" height="1080"><source src="era0.mp4" type="video/mp4"></video>
+<video controls playsinline muted loop preload="none" poster="era0-poster.jpg" width="1920" height="1080"><source src="era0.mp4" type="video/mp4"></video>
+<script>{// plays while at least half of it is on screen, pauses when scrolled away; not for people who ask for less motion
+const v=document.querySelector('#watch video');let mine=true,away=false;v.addEventListener('pause',()=>{if(away)away=false;else mine=false});v.addEventListener('play',()=>{mine=true});
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
+ new IntersectionObserver(([e])=>{if(e.isIntersecting){if(mine&&v.paused)v.play().catch(()=>{})}else if(!v.paused){away=true;v.pause()}},{threshold:.5}).observe(v)}</script>
 </section>
 
 <section id="road">
